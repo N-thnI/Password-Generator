@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 6 | StealthPass Gen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Stealth<span>Pass</span></h1>
+            <p>Advanced Entropy Generator</p>
+        </header>
+
+        <div class="display-box">
+            <input type="text" id="password-display" readonly placeholder="Click Generate">
+            <button id="copy-btn" title="Copy to Clipboard">📋</button>
+        </div>
+
+        <div class="settings">
+            <div class="setting-item">
+                <label>Length: <span id="length-num">12</span></label>
+                <input type="range" id="length-slider" min="8" max="32" value="12">
+            </div>
+
+            <div class="options">
+                <label class="check-item">
+                    <input type="checkbox" id="inc-numbers" checked> 
+                    <span>Include Numbers</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox" id="inc-symbols" checked> 
+                    <span>Include Symbols</span>
+                </label>
+            </div>
+
+            <button id="generate-btn">GENERATE SECURE KEY</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
